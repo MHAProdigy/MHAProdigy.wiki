@@ -1,16 +1,16 @@
 # Modules:
 
 List:
-* [Variables](#Variables)
-* [Placeholders](#Placeholders)
-* [Nameplates](#Nameplates)
-* [Custom Items](#Custom-Items)
-* [Fountain](#Fountain)
-* [Discord](#Discord)
-* [Player Status (MOTD)](#Player-Status-motd)
-* [Tags](#Tags)
-* [Quirk Skins](#Quirk-Skins)
-* [Quirk Manager](#Quirk-Manager)
+* [Variables](#variables)
+* [Placeholders](#placeholders)
+* [Nameplates](#nameplates)
+* [Custom Items](#custom-items)
+* [Fountain](#fountain)
+* [Discord](#discord)
+* [Player Status (MOTD)](#player-status-motd)
+* [Tags](#tags)
+* [Quirk Skins](#quirk-skins)
+* [Quirk Manager](#quirk-manager)
 
 Every configuration change requires a reload of the plugin ([[Commands]]). Any MagicSpells-related configuration also requires a MAgicSpells reload.
 
